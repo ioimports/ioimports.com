@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#CFD3D8"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="200" fill="#0B0D0F"/>
+  <text x="50%" y="50%" fill="url(#g)" font-family="Segoe UI, Arial, sans-serif" font-size="86" text-anchor="middle" dominant-baseline="middle" letter-spacing="4">IO IMPORTS</text>
+</svg>

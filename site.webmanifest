@@ -1,0 +1,15 @@
+{
+  "name": "IO Imports",
+  "short_name": "IO Imports",
+  "theme_color": "#0B0D0F",
+  "background_color": "#FFFFFF",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/"
+}
