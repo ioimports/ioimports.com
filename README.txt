@@ -3,7 +3,7 @@
 Arquivos prontos para publicar no Netlify, Vercel, GitHub Pages ou seu host.
 
 ## Como editar rápido
-- **WhatsApp:** procure por `wa.me/5500000000000` no `index.html` e troque pelo seu número (DDI 55 + DDD + número, sem símbolos).
+- **WhatsApp:** procure por `wa.me/+55 (11) 97775-2932` no `index.html` e troque pelo seu número (DDI 55 + DDD + número, sem símbolos).
 - **Instagram e e-mail:** edite a seção **Contato** e o rodapé.
 - **Preços:** ajuste os textos dos cards em `#produtos` no `index.html`.
 - **Logo:** substitua `assets/logo.svg` pelo seu logo (mantenha o nome ou ajuste o `src`).
